@@ -1,3 +1,3 @@
 Given
 - A DAG graph representing the workflow of a complex job
-![](http://pasteboard.co/2iQRYoutR.png)
+![](https://cdn.pbrd.co/images/2iQRYoutR.png)
