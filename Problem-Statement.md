@@ -16,3 +16,7 @@ VM differences in memory, mips, networking, storage, etc.
 **Constraints**
 - Workflow in DAG
 - VM limited memory/bandwidth/...
+
+**Data source**
+Workflow
+fMRI ( mostly processed in parallel), is the workflow for [Functional magnetic resonance imaging](https://en.wikipedia.org/wiki/Functional_magnetic_resonance_imaging)
