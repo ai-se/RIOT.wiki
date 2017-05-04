@@ -1,1 +1,0 @@
-A hyper-heuristic scheduling algorithm for cloud
