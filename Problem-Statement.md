@@ -25,4 +25,5 @@ Following Tsai'14@IEEE CloudComputing
 - protein (mostly in parallel)
 - j30, j60, j90 ( large number of tasks, sequential + parallel) [Check this](http://www.projectmanagement.ugent.be/?q=research/data)
 
- 
+## VM configurations
+https://aws.amazon.com/ec2/instance-types/
