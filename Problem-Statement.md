@@ -18,5 +18,11 @@ VM differences in memory, mips, networking, storage, etc.
 - VM limited memory/bandwidth/...
 
 **Data source**
-Workflow
-fMRI ( mostly processed in parallel), is the workflow for [Functional magnetic resonance imaging](https://en.wikipedia.org/wiki/Functional_magnetic_resonance_imaging)
+## Workflow
+Following Tsai'14@IEEE CloudComputing
+- fMRI ( mostly processed in parallel, but has one bottleneck
+), is the workflow for [functional magnetic resonance imaging](https://en.wikipedia.org/wiki/Functional_magnetic_resonance_imaging)
+- protein (mostly in parallel)
+- j30, j60, j90 ( large number of tasks, sequential + parallel) [Check this](http://www.projectmanagement.ugent.be/?q=research/data)
+
+ 
