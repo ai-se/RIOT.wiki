@@ -1,6 +1,7 @@
 # Static algorithm
 - MIN_MIN
 - MIN_MAX
+(see https://www.slideshare.net/RaduStoenescu/heuristicbas)
 
 # Heuristic
 - Simulated annealing
